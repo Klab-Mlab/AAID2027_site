@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /README.md
+
+Sitemap: https://aaid2027.com/sitemap.xml
