@@ -222,6 +222,12 @@ main p { text-align: justify; }
 }
 .box p { margin: 0; }
 
+.speaker-photo {
+  display: block;
+  width: 360px;
+  margin: 8px 0 12px;
+}
+
 .tba {
   padding: 28px;
   background: #faf6f5;

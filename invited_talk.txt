@@ -1,0 +1,8 @@
+Speaker
+Christine Azevedo Coste
+
+Title
+Restoring Grasp Function in Upper Limb Paralysis: Between Scientific Challenges, Technological Solutions, and the Realities of Use.
+
+Abstract
+In this keynote lecture, I will address the challenges of restoring grasping movements in individuals with spinal cord injury. I will present the research conducted by my team on different technological approaches, including surface and implantable functional electrical stimulation (FES) neuroprostheses, as well as exoskeletons to restore hand functions. Beyond the development of assistive technologies, the objective of this lecture is to shed light on the realities of their use, highlighting the needs and constraints of end users while identifying the key scientific and technological challenges that remain to be addressed. Particular emphasis will be placed on the interplay between scientific advances, technological developments, and the practical requirements of restoring grasp function in everyday life. This perspective is grounded in a lean-tech approach that aims to develop technological solutions more closely aligned with users’ actual needs and constraints. By placing individual needs at the heart of the co-design process, this approach seeks to prioritize simplicity from the user’s perspective, both in the technologies designed to assist hand movements and in the human–machine interfaces used to control them.
